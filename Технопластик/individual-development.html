@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technoplastic</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="d-xl-block d-none border-bottom border-light py-4 ">
+            <div class="container">
+                <div class="row text-xs justify-content-between d-xl-flex d-none">
+                    <div class="col-lg-2">
+                        <div class="w-100 h-100">
+                            <a href="index.html">
+                                <img src="assets/icons/main-icons/logo.svg" alt="" class="img-fluid">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="w-100 h-100 d-flex align-items-center">
+                            <a href="tel:+998901557888" class="d-flex gap-2">
+                                <span>
+                                    <i class="bi bi-telephone"></i>
+                                </span>
+                                <span>+998 90 155 78 88</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xxl-2 col-lg-3">
+                        <div class="w-100 h-100 d-flex align-items-center">
+                            <a href="mailto:info@technoplastic.uz" class="d-flex gap-2">
+                                <span>
+                                    <i class="bi bi-globe2"></i>
+                                </span>
+                                <span>
+                                    info@technoplastic.uz
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="w-100 h-100 d-flex align-items-center  gap-3">
+                            <button class="bg-transparent py-1 search-button rounded-5 d-flex align-items-center gap-2 justify-content-start">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <span>Поиск</span>
+                            </button>
+                            <div class="dropdown">
+                                <button class="border-0 bg-transparent p-0 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    RU
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Английский</a></li>
+                                    <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar-dark navbar bg-corp text-white navbar-expand-xl sticky-lg-top">
+        <div class="container">
+            <div class="d-xl-none w-100 d-flex justify-content-between align-items-center">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/icons/main-icons/logo-mobile.svg" alt="" class="logo">
+                </a>
+
+                <div class="d-flex align-items-center gap-3">
+                    <div class="border rounded-5 border-1 px-3 py-1">
+                        <i class="fa-solid fa-magnifying-glass "></i>
+                    </div>
+
+                    <div class="dropdown">
+                        <button class="border-0 bg-transparent p-0 text-white dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">RU</button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Английский</a></li>
+                            <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                        </ul>
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto py-3 gap-xxl-4 gap-xl-2">
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                О компании
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about.html">О нас</a></li>
+                                <li><a class="dropdown-item" href="history.html">История компании</a></li>
+                                <li><a class="dropdown-item" href="news.html">Новости</a></li>
+                                <li><a class="dropdown-item" href="social-responsibility.html">Социальная ответственность</a></li>
+                                <li><a class="dropdown-item" href="corporative-management.html">Корпоративное управление</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Производство
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="production-technology.html">Производственные технологии</a></li>
+                                <li><a class="dropdown-item" href="laboratory-base.html">Лабораторная база</a></li>
+                                <li><a class="dropdown-item" href="iso-sertificate.html">Сертификация (ISO)</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Продукция
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="production.html">TechnoAdd™ — добавки и мастербатчи</a></li>
+                                <li><a class="dropdown-item" href="production.html">Techpolen™ — PP-компаунды</a></li>
+                                <li><a class="dropdown-item" href="production.html">Techabryl™ — ABS-компаунды</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Решения
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="production.html">Плёнки и упаковка</a></li>
+                                <li><a class="dropdown-item" href="production.html">Литьё под давлением</a></li>
+                                <li><a class="dropdown-item" href="production.html">Рафия и FIBC</a></li>
+                                <li><a class="dropdown-item" href="production.html">Трубы и профили</a></li>
+                                <li><a class="dropdown-item" href="production.html">Автомобильные компоненты</a></li>
+                                <li><a class="dropdown-item" href="production.html">Бытовая техника</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Инженерный подход
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="process-stabilization.html">Стабилизация процесса</a></li>
+                                <li><a class="dropdown-item" href="quality-improvement.html">Повышение качества</a></li>
+                                <li><a class="dropdown-item" href="cost-optimization.html">Оптимизация затрат</a></li>
+                                <li><a class="dropdown-item" href="recycling-of-secondary.html">Переработка вторичного сырья</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="individual-development.html">Индивидуальные разработки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="py-lg-0 py-5">
+            <div class="container">
+                <div class="row gy-4 justify-content-between">
+                    <div class="col-lg-5">
+                        <div class="pe-lg-3 w-100 h-100 d-flex flex-column justify-content-center">
+                            <h1 class="text-4xl fw-semibold">Индивидуальные разработки</h1>
+                            <h3 class="lh-1 mt-3">Индивидуальные разработки: Материалы под ваши задачи</h3>
+
+                            <div class="pt-4">
+                                <p>Мы проектируем полимерные структуры с заданными свойствами, когда стандартные решения не обеспечивают нужный результат.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <img src="assets/images/individual-development/1.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 overflow-hidden bg-white border-top">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-12 col-md-4 position-relative min-vh-50 md-min-vh-0">
+                    <img src="assets/images/individual-development/Individual.png" alt="Когда необходима индивидуальная разработка">
+                </div>
+
+                <div class="col-12 col-md-8 d-flex flex-column justify-content-center px-4 py-5 p-lg-5">
+                    <div style="max-width: 820px;" class="me-auto ms-md-4 py-lg-4 text-start">
+                        <div class="mb-5">
+                            <h2 class="text-dark fw-semibold mb-3">Когда необходима индивидуальная разработка?</h2>
+                            <p class="m-0 lh-base">
+                                Стандартные марки полимеров не всегда справляются с экстремальными условиями или специфическими требованиями рынка. Мы помогаем, если вам нужно:
+                            </p>
+                        </div>
+
+                        <!-- Сетка параметров 2х2 в швейцарском стиле -->
+                        <div class="row row-cols-1 row-cols-sm-2 g-x-5 g-y-4">
+
+                            <!-- Блок 1: Уникальное сочетание свойств -->
+                            <div class="col mb-2">
+                                <h5 class="fw-semibold text-corp mb-2 fs-6">Уникальное сочетание свойств</h5>
+                                <p class="text-secondary small m-0 lh-base">
+                                    Например, высокая ударопрочность при сохранении идеального глянца поверхности.
+                                </p>
+                            </div>
+
+                            <!-- Блок 2: Специфическая стойкость -->
+                            <div class="col mb-2">
+                                <h5 class="fw-semibold text-corp mb-2 fs-6">Специфическая стойкость</h5>
+                                <p class="text-secondary small m-0 lh-base">
+                                    К редким химикатам, экстремально низким температурам или жесткому УФ-излучению.
+                                </p>
+                            </div>
+
+                            <!-- Блок 3: Адаптация под оборудование -->
+                            <div class="col mb-2 mb-sm-0">
+                                <h5 class="fw-semibold text-corp mb-2 fs-6">Адаптация под оборудование</h5>
+                                <p class="text-secondary small m-0 lh-base">
+                                    Настройка реологии материала под особенности именно вашей производственной линии.
+                                </p>
+                            </div>
+
+                            <!-- Блок 4: Импортозамещение -->
+                            <div class="col">
+                                <h5 class="fw-semibold text-corp mb-2 fs-6">Импортозамещение</h5>
+                                <p class="text-secondary small m-0 lh-base">
+                                    Воссоздание или улучшение свойств зарубежных компаундов, поставки которых ограничены или экономически невыгодны.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5  position-relative bg-main">
+
+            <div class="container py-lg-4 text-start">
+                <div class="row align-items-start g-5">
+
+                    <!-- Левая колонка: Заголовок и подзаголовок -->
+                    <div class="col-12 col-md-8 pt-3">
+                        <h2 class="text-dark fw-semibold mb-3">Процесс разработки</h2>
+                        <p class=" m-0 lh-base">
+                            Мы превращаем сложную инженерную задачу в предсказуемый результат
+                        </p>
+                        <div class="mt-5 position-relative ps-md-5">
+
+                            <!-- Вертикальная линия таймлайна -->
+                            <div class="position-absolute top-0 bottom-0 start-0 bg-secondary opacity-25 ms-3 d-none d-md-block" style="width: 2px; left: 24px !important;"></div>
+
+                            <div class="d-flex flex-column gap-5 position-relative">
+
+                                <!-- Шаг 1: Технический аудит и ТЗ -->
+                                <div class="d-flex align-items-start gap-4 position-relative">
+                                    <!-- Точка на линии -->
+                                    <div class="bg-corp rounded-circle position-absolute start-0 translate-middle-x mt-2 d-none d-md-block"
+                                        style="width: 12px; height: 12px; left: -7px !important; z-index: 1;"></div>
+                                    <div class="ps-5">
+                                        <h5 class="fw-semibold text-corp mb-2 fs-5">Технический аудит и ТЗ</h5>
+                                        <p class=" m-0 lh-sm">
+                                            Наши инженеры анализируют ваше изделие, условия его эксплуатации и текущие проблемы в производстве.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Шаг 2: Лабораторный синтез -->
+                                <div class="d-flex align-items-start gap-4 position-relative">
+                                    <!-- Точка на линии -->
+                                    <div class="bg-corp rounded-circle position-absolute start-0 translate-middle-x mt-2 d-none d-md-block"
+                                        style="width: 12px; height: 12px; left: -7px !important; z-index: 1;"></div>
+                                    <div class="ps-5">
+                                        <h5 class="fw-semibold text-corp mb-2 fs-5">Лабораторный синтез</h5>
+                                        <p class="m-0 lh-sm">
+                                            В собственном R&D-центре мы создаем несколько вариантов рецептур, подбирая синергетические комбинации полимерных матриц и аддитивов.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Шаг 3: Прототипирование -->
+                                <div class="d-flex align-items-start gap-4 position-relative">
+                                    <!-- Точка на линии -->
+                                    <div class="bg-corp rounded-circle position-absolute start-0 translate-middle-x mt-2 d-none d-md-block"
+                                        style="width: 12px; height: 12px; left: -7px !important; z-index: 1;"></div>
+                                    <div class="ps-5">
+                                        <h5 class="fw-semibold text-corp mb-2 fs-5">Прототипирование</h5>
+                                        <p class="m-0 lh-sm">
+                                            Изготовление опытной партии материала для первичных тестов физико-механических показателей.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Шаг 4: Промышленные испытания -->
+                                <div class="d-flex align-items-start gap-4 position-relative">
+                                    <!-- Точка на линии -->
+                                    <div class="bg-corp rounded-circle position-absolute start-0 translate-middle-x mt-2 d-none d-md-block"
+                                        style="width: 12px; height: 12px; left: -7px !important; z-index: 1;"></div>
+                                    <div class="ps-5">
+                                        <h5 class="fw-semibold text-corp mb-2 fs-5">Промышленные испытания</h5>
+                                        <p class="m-0 lh-sm">
+                                            Совместный запуск на вашем оборудовании. Мы присутствуем на площадке, чтобы довести параметры переработки до идеала.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Шаг 5: Серийное производство -->
+                                <div class="d-flex align-items-start gap-4 position-relative">
+                                    <!-- Точка на линии -->
+                                    <div class="bg-corp rounded-circle position-absolute start-0 translate-middle-x mt-2 d-none d-md-block"
+                                        style="width: 12px; height: 12px; left: -7px !important; z-index: 1;"></div>
+                                    <div class="ps-5">
+                                        <h5 class="fw-semibold text-corp mb-2 fs-5">Серийное производство</h5>
+                                        <p class=" m-0 lh-sm">
+                                            Фиксация финальной рецептуры в цифровой библиотеке и регулярные поставки со 100% повторяемостью свойств.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 overflow-hidden bg-white position-relative">
+            <div class="w-100 position-relative min-vh-40 overflow-hidden" style="height: 500px;">
+                <img src="assets/images/individual-development/Custpmization.png" alt="Наши возможности в кастомизации" class="w-100 h-100 object-fit-cover">
+            </div>
+
+            <!-- Контентная часть: Карточки возможностей (Швейцарский стиль с перекрытием изображения) -->
+            <div class="container position-relative text-start" style="margin-top: -60px; z-index: 2;">
+                <div class="bg-white p-4 p-lg-5 shadow-sm">
+
+                    <!-- Заголовок блока -->
+                    <div class="mb-5 text-start text-md-center">
+                        <h2 class="text-dark fw-semibold m-0">Наши возможности в кастомизации</h2>
+                    </div>
+
+                    <!-- Сетка: Три направления кастомизации -->
+                    <div class="row row-cols-1 row-cols-md-3 g-4 g-lg-5">
+
+                        <!-- Направление 1: Функциональные компаунды -->
+                        <div class="col d-flex flex-column">
+                            <h5 class="fw-semibold text-corp mb-3 fs-6">Функциональные компаунды</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Антипирены (V0, V1, V2), антистатики, антимикробные добавки, термостабилизаторы.
+                            </p>
+                        </div>
+
+                        <!-- Направление 2: Наполненные системы -->
+                        <div class="col d-flex flex-column">
+                            <h5 class="fw-semibold text-corp mb-3 fs-6">Наполненные системы</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Талько-, мело- и стеклонаполненные материалы с прецизионной дозировкой.
+                            </p>
+                        </div>
+
+                        <!-- Направление 3: Эстетические решения -->
+                        <div class="col d-flex flex-column">
+                            <h5 class="fw-semibold text-corp mb-3 fs-6">Эстетические решения</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Разработка спецэффектов (металлик, перламутр) и попадание в цвет по каталогам RAL, Pantone или вашему физическому образцу.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 py-5 overflow-hidden bg-white">
+            <div class="container">
+                <div class="row g-0 align-items-stretch justify-content-between">
+                    <!-- Левая колонка: Изображение высыпающихся оранжевых гранул -->
+                    <div class="col-12 col-md-5 position-relative min-vh-50 md-min-vh-0">
+                        <img src="assets/images/individual-development/Why.png" alt="Почему это выгодно заказчику" class="w-100 h-100 object-fit-cover">
+                    </div>
+
+                    <!-- Правая колонка: Текстовый контент с преимуществами -->
+                    <div class="col-12 col-md-6 d-flex flex-column justify-content-center ">
+                        <div style="max-width: 580px;" class=" py-lg-4 text-start">
+
+                            <!-- Заголовок блока -->
+                            <h2 class="text-dark fw-semibold mb-5">Почему это выгодно заказчику?</h2>
+
+                            <!-- Вертикальный список преимуществ с иконками -->
+                            <div class="d-flex flex-column gap-5">
+
+                                <!-- Преимущество 1: Эксклюзивность -->
+                                <div class="d-flex align-items-center gap-4">
+                                    <div class="bg-corp text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-gem fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-semibold text-dark mb-2 fs-6">Эксклюзивность</h5>
+                                        <p class="text-secondary small m-0 lh-base">
+                                            Вы получаете материал, разработанный специально для вашего продукта, что дает вам преимущество перед конкурентами.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Преимущество 2: Снижение себестоимости -->
+                                <div class="d-flex align-items-center gap-4">
+                                    <div class="bg-corp text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-piggy-bank fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-semibold text-dark mb-2 fs-6">Снижение себестоимости</h5>
+                                        <p class="text-secondary small m-0 lh-base">
+                                            Мы не закладываем в рецептуру лишние дорогие компоненты, если они не нужны для вашей конкретной задачи.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Преимущество 3: Инженерная поддержка -->
+                                <div class="d-flex align-items-center gap-4">
+                                    <div class="bg-corp text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-flask fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-semibold text-dark mb-2 fs-6">Инженерная поддержка</h5>
+                                        <p class="text-secondary small m-0 lh-base">
+                                            Вы получаете не просто сырье, а команду химиков-технологов, которые сопровождают ваш проект на всех этапах.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 overflow-hidden bg-white">
+            <div class="container">
+                <div class="row g-0 align-items-stretch justify-content-between">
+
+                    <!-- Левая колонка: Контентная часть (Конфиденциальность) -->
+                    <div class="col-12 col-md-5 d-flex flex-column justify-content-center">
+                        <div class=" py-lg-4 text-start">
+                            <!-- Заголовок блока -->
+                            <h2 class="text-corp fw-semibold mb-4">Конфиденциальность</h2>
+
+                            <!-- Описание гарантий безопасности -->
+                            <div class="d-flex flex-column gap-3">
+                                <p class=" m-0 lh-base">
+                                    Мы гарантируем защиту интеллектуальной собственности наших клиентов.
+                                </p>
+
+                                <p class=" m-0 lh-base">
+                                    Разработанные по индивидуальному заказу рецептуры закрепляются за заказчиком и не подлежат передаче третьим лицам.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 position-relative min-vh-50 md-min-vh-0">
+                        <img src="assets/images/individual-development/Lock.png" alt="Конфиденциальность и защита данных" class="w-100 h-100 object-fit-cover" style="object-position: center center;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-white position-relative">
+
+            <div class="container py-lg-4 text-start">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+
+                        <!-- Заголовок и подзаголовок формы -->
+                        <div class="mb-5 pt-3">
+                            <h2 class="text-corp fw-semibold mb-3">Сделать заказ</h2>
+                            <p class=" m-0 lh-base">
+                                Разработка полимерных решений по вашему техническому заданию. От анализа эталона до промышленного внедрения на вашей линии. Оставьте заявку на первичную консультацию
+                                технолога.
+                            </p>
+                        </div>
+
+                        <!-- Форма обратной связи -->
+                        <form action="#" method="POST" class="d-flex flex-column gap-4">
+                            <!-- Поле: Имя и фамилия -->
+                            <div class="form-group">
+                                <label for="userName" class="form-label text-dark fw-medium small mb-2">Имя и фамилия</label>
+                                <input type="text" id="userName" name="name" class="form-control form-control-lg border-secondary-subtle rounded-1 fs-6 p-3" placeholder="(Обязательное поле)" required>
+                            </div>
+
+                            <!-- Поле: Название компании -->
+                            <div class="form-group">
+                                <label for="companyName" class="form-label text-dark fw-medium small mb-2">Название компании</label>
+                                <input type="text" id="companyName" name="company" class="form-control form-control-lg border-secondary-subtle rounded-1 fs-6 p-3"
+                                    placeholder="(Обязательное поле — важно для проверки через CRM)" required>
+                            </div>
+
+                            <!-- Поле: Ваш город/регион -->
+                            <div class="form-group">
+                                <label for="userRegion" class="form-label text-dark fw-medium small mb-2">Ваш город/регион:</label>
+                                <input type="text" id="userRegion" name="region" class="form-control form-control-lg border-secondary-subtle rounded-1 fs-6 p-3"
+                                    placeholder="(Важно для учета логистики и климатических условий эксплуатации изделия)">
+                            </div>
+
+                            <!-- Поле: Контактный телефон / Telegram -->
+                            <div class="form-group">
+                                <label for="userContact" class="form-label text-dark fw-medium small mb-2">Контактный телефон / Telegram:</label>
+                                <input type="text" id="userContact" name="contact" class="form-control form-control-lg border-secondary-subtle rounded-1 fs-6 p-3"
+                                    placeholder="(Для оперативной связи технологов)" required>
+                            </div>
+
+                            <!-- Поле: Email -->
+                            <div class="form-group">
+                                <label for="userEmail" class="form-label text-dark fw-medium small mb-2">Email:</label>
+                                <input type="email" id="userEmail" name="email" class="form-control form-control-lg border-secondary-subtle rounded-1 fs-6 p-3"
+                                    placeholder="(Для отправки официального технического предложения)" required>
+                            </div>
+
+                            <!-- Поле: Что именно нужно разработать? -->
+                            <div class="form-group position-relative">
+                                <label for="userTask" class="form-label text-dark fw-medium small mb-2">Что именно нужно разработать?</label>
+                                <div class="position-relative">
+                                    <textarea id="userTask" name="task" rows="4" class="form-control form-control-lg border-secondary-subtle rounded-1 fs-6 p-3 ps-5"
+                                        placeholder="(Например: «Нужен аналог импортного ПП с высокой ударопрочностью» или «Разработать негорючий АБС для корпусов»)"></textarea>
+                                    <i class="bi bi-pencil position-absolute top-0 start-0 mt-3 ms-3 text-secondary opacity-50 fs-5"></i>
+                                </div>
+                            </div>
+
+                            <!-- Кнопка отправки в швейцарском стиле -->
+                            <div class="mt-2">
+                                <button type="submit" class="btn btn-corp rounded-3 px-5 py-2">
+                                    Отправить заявку
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-white py-5 bg-corp">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-2">
+                    <img src="assets/images/logo-white.png" class="img-fluid" alt="Technoplastic">
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">О компании</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">О нас</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">История компании</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Новости</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Социальная ответственность</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Корпоративное управление</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">Производство</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Производственные технологии</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Лабораторная база</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Сертификация (ISO)</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">Продукция</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">TechnoAdd™ — добавки и мастербатчи</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Techpolen™ — PP-компаунды</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Techabryl™ — ABS-компаунды</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">Решения</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Плёнки и упаковка</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Литьё под давлением</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Рафия и FIBC</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Трубы и профили</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Автомобильные компоненты</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Бытовая техника</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="row gy-4">
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">Инженерный подход</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Стабилизация процесса</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Повышение качества</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Оптимизация затрат</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Переработка вторичного сырья</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">
+                            <a href="#" class="text-white text-decoration-none">Индивидуальные разработки</a>
+                        </h5>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">Контакты</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
+                            <li class="d-flex align-items-start gap-2 small text-white opacity-75">
+                                <span class="flex-shrink-0"><i class="bi bi-telephone-fill"></i></span>
+                                <a href="tel:+998998738000" class="text-white text-decoration-none">+998 99 873 80 00</a>
+                            </li>
+                            <li class="d-flex align-items-start gap-2 small text-white opacity-75">
+                                <span class="flex-shrink-0"><i class="bi bi-envelope-fill"></i></span>
+                                <a href="mailto:info@technoplastic.uz" class="text-white text-decoration-none">info@technoplastic.uz</a>
+                            </li>
+                            <li class="d-flex align-items-start gap-2 small text-white opacity-75">
+                                <span class="flex-shrink-0"><i class="bi bi-geo-alt-fill"></i></span>
+                                <span>г.Ташкент, Сергелийский район, ул. Новосергелийская, д. 14 А</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">Социальные сети</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-telegram"></i> Telegram
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-facebook"></i> Facebook
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-whatsapp"></i> WhatsApp
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-instagram"></i> Instagram
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/f817facf9f.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/main.js"></script>
+</body>
+
+</html>

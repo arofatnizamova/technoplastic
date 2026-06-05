@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technoplastic</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="d-xl-block d-none border-bottom border-light py-4 ">
+            <div class="container">
+                <div class="row text-xs justify-content-between d-xl-flex d-none">
+                    <div class="col-lg-2">
+                        <div class="w-100 h-100">
+                            <a href="index.html">
+                                <img src="assets/icons/main-icons/logo.svg" alt="" class="img-fluid">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="w-100 h-100 d-flex align-items-center">
+                            <a href="tel:+998901557888" class="d-flex gap-2">
+                                <span>
+                                    <i class="bi bi-telephone"></i>
+                                </span>
+                                <span>+998 90 155 78 88</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xxl-2 col-lg-3">
+                        <div class="w-100 h-100 d-flex align-items-center">
+                            <a href="mailto:info@technoplastic.uz" class="d-flex gap-2">
+                                <span>
+                                    <i class="bi bi-globe2"></i>
+                                </span>
+                                <span>
+                                    info@technoplastic.uz
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="w-100 h-100 d-flex align-items-center  gap-3">
+                            <button class="bg-transparent py-1 search-button rounded-5 d-flex align-items-center gap-2 justify-content-start">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <span>Поиск</span>
+                            </button>
+                            <div class="dropdown">
+                                <button class="border-0 bg-transparent p-0 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    RU
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Английский</a></li>
+                                    <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar-dark navbar bg-corp text-white navbar-expand-xl sticky-lg-top">
+        <div class="container">
+            <div class="d-xl-none w-100 d-flex justify-content-between align-items-center">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/icons/main-icons/logo-mobile.svg" alt="" class="logo">
+                </a>
+
+                <div class="d-flex align-items-center gap-3">
+                    <div class="border rounded-5 border-1 px-3 py-1">
+                        <i class="fa-solid fa-magnifying-glass "></i>
+                    </div>
+
+                    <div class="dropdown">
+                        <button class="border-0 bg-transparent p-0 text-white dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">RU</button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Английский</a></li>
+                            <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                        </ul>
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto py-3 gap-xxl-4 gap-xl-2">
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                О компании
+                            </button>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about.html">О нас</a></li>
+                                <li><a class="dropdown-item" href="history.html">История компании</a></li>
+                                <li><a class="dropdown-item" href="news.html">Новости</a></li>
+                                <li><a class="dropdown-item" href="social-responsibility.html">Социальная ответственность</a></li>
+                                <li><a class="dropdown-item" href="corporative-management.html">Корпоративное управление</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Производство
+                            </button>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="production-technology.html">Производственные технологии</a></li>
+                                <li><a class="dropdown-item" href="laboratory-base.html">Лабораторная база</a></li>
+                                <li><a class="dropdown-item" href="iso-sertificate.html">Сертификация (ISO)</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Продукция
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="production.html">TechnoAdd™ — добавки и мастербатчи</a></li>
+                                <li><a class="dropdown-item" href="production.html">Techpolen™ — PP-компаунды</a></li>
+                                <li><a class="dropdown-item" href="production.html">Techabryl™ — ABS-компаунды</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Решения
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="production.html">Плёнки и упаковка</a></li>
+                                <li><a class="dropdown-item" href="production.html">Литьё под давлением</a></li>
+                                <li><a class="dropdown-item" href="production.html">Рафия и FIBC</a></li>
+                                <li><a class="dropdown-item" href="production.html">Трубы и профили</a></li>
+                                <li><a class="dropdown-item" href="production.html">Автомобильные компоненты</a></li>
+                                <li><a class="dropdown-item" href="production.html">Бытовая техника</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Инженерный подход
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="process-stabilization.html">Стабилизация процесса</a></li>
+                                <li><a class="dropdown-item" href="quality-improvement.html">Повышение качества</a></li>
+                                <li><a class="dropdown-item" href="cost-optimization.html">Оптимизация затрат</a></li>
+                                <li><a class="dropdown-item" href="recycling-of-secondary.html">Переработка вторичного сырья</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="individual-development.html">Индивидуальные разработки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="py-lg-0 py-5">
+            <div class="container">
+                <div class="row gy-4 justify-content-between">
+                    <div class="col-lg-5">
+                        <div class="pe-lg-3 w-100 h-100 d-flex flex-column justify-content-center">
+                            <h1 class="text-4xl fw-semibold">Стабилизация процесса</h1>
+                            <h3 class="lh-1 mt-3">Бесперебойная работа вашего оборудования</h3>
+
+                            <div class="pt-4">
+                                <p>Мы устраняем технологические барьеры, обеспечивая предсказуемое поведение расплава и высокую скорость производства.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <img src="assets/images/process-stabilization/1.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-white">
+            <div class="container py-lg-4">
+                <h2 class="text-dark fw-semibold mb-5">Устранение дефектов поверхности</h2>
+
+                <!-- Сетка: Проблема / Наше решение / Результат -->
+                <div class="row row-cols-1 row-cols-md-3 g-5 text-start">
+                    <div class="col">
+                        <div class="pt-4">
+                            <h5 class="fw-semibold text-corp mb-3">Проблема</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Появление «акульей кожи», шероховатостей или микротрещин на поверхности изделия при высоких скоростях экструзии.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="pt-4">
+                            <h5 class="fw-semibold text-corp mb-3">Наше решение</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Использование процессинговых добавок (PPA), которые снижают трение расплава о металлические части оборудования.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="pt-4">
+                            <h5 class="fw-semibold text-corp mb-3">Результат</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Идеално гладкая поверхность изделия даже при работе на предельных скоростях линии.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 overflow-hidden bg-light">
+            <div class="container">
+                <div class="row g-0 align-items-stretch justify-content-between">
+                    <div class="col-12 col-md-6 position-relative min-vh-50 md-min-vh-0">
+                        <img src="assets/images/process-stabilization/Pressure.png" alt="Снижение давления расплава" class="w-100 h-100 object-fit-cover">
+                    </div>
+
+                    <div class="col-12 col-md-5 d-flex flex-column justify-content-center">
+                        <div class="ms-md-4 py-lg-4 text-start">
+                            <h2 class="text-dark fw-semibold mb-5">Снижение давления расплава</h2>
+
+                            <div class="mb-5">
+                                <h5 class="fw-semibold text-corp mb-2">Проблема</h5>
+                                <p class="m-0 lh-sm">
+                                    Перегрузка двигателя экструдера и быстрый износ оборудования из-за высокой вязкости материала.
+                                </p>
+                            </div>
+
+                            <div class="mb-5">
+                                <h5 class="fw-semibold text-corp mb-2">Наше решение</h5>
+                                <p class=" m-0 lh-sm">
+                                    Подбор оптимальных модификаторов реологии, которые позволяют снизить давление в головке экструдера без изменения физико-механических свойств конечного продукта.
+                                </p>
+                            </div>
+
+                            <div>
+                                <h5 class="fw-semibold text-corp mb-2">Результат</h5>
+                                <p class="m-0 lh-sm">
+                                    Продление ресурса оборудования и снижение энергопотребления на единицу продукции.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-white">
+            <div class="container py-lg-4">
+                <div class="row text-start mb-5">
+                    <div class="col-lg-5">
+                        <h2 class="text-dark fw-semibold m-0">Стабильность показателя текучести расплава (ПТР/MFI)</h2>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-5 text-start">
+
+                    <!-- Проблема -->
+                    <div class="col d-flex flex-column justify-content-between">
+                        <div class=" pt-4 mb-4">
+                            <h5 class="fw-semibold text-corp mb-3">Проблема</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Неравномерная толщина стенки изделия и разброс веса из-за нестабильности сырья (особенно актуально при работе с вторичными материалами).
+                            </p>
+                        </div>
+                        <div class="text-dark fw-semibold display-6 lh-1  mt-auto">01</div>
+                    </div>
+
+                    <!-- Наше решение -->
+                    <div class="col d-flex flex-column justify-content-between">
+                        <div class=" pt-4 mb-4">
+                            <h5 class="fw-semibold text-corp mb-3">Наше решение</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Применение стабилизаторов и регуляторов вязкости, которые «выравнивают» ПТР внутри партии.
+                            </p>
+                        </div>
+                        <div class="text-dark fw-semibold display-6 lh-1  mt-auto">02</div>
+                    </div>
+
+                    <!-- Результат -->
+                    <div class="col d-flex flex-column justify-content-between">
+                        <div class=" pt-4 mb-4">
+                            <h5 class="fw-semibold text-corp mb-3">Результат</h5>
+                            <p class="text-secondary small m-0 lh-base">
+                                Воспроизводимость свойств каждой отливки и минимизация брака при литье под давлением.
+                            </p>
+                        </div>
+                        <div class="text-dark fw-semibold display-6 lh-1  mt-auto">03</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 overflow-hidden bg-main">
+            <div class="w-100 position-relative" style="height: 420px;">
+                <img src="assets/images/process-stabilization/Roof.png" alt="Сокращение времени перехода" class="w-100 h-100 object-fit-cover">
+            </div>
+
+            <div class="container py-5 py-lg-5">
+                <div class="text-start mb-5">
+                    <h2 class="text-dark fw-semibold m-0">Сокращение времени перехода</h2>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-5 text-start">
+                    <div class="col">
+                        <div class=" pt-4">
+                            <h5 class="fw-semibold text-corp mb-5">Проблема</h5>
+                            <p class="lh-sm">
+                                Длительные простои при смене цвета или марки материала, ведущие к потере сырья.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="pt-4">
+                            <h5 class="fw-semibold text-corp mb-5">Наше решение</h5>
+                            <p class="lh-sm">
+                                Специализированные чистящие составы и технологические добавки, ускоряющие очистку шнеков и каналов.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="pt-4">
+                            <h5 class="fw-semibold text-corp mb-5">Результат</h5>
+                            <p class="lh-sm">
+                                Быстрый запуск производства и сокращение объема технологических отходов.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 ">
+            <div class="container py-lg-4">
+
+                <!-- Заголовок блока -->
+                <div class="text-start mb-5">
+                    <h2 class="text-corp fw-semibold m-0">Вклад в развитие региона и отрасли</h2>
+                </div>
+
+                <!-- Сетка карточек в швейцарском стиле -->
+                <div class="row row-cols-1 row-cols-md-3 g-4 text-start">
+
+                    <!-- Проблема -->
+                    <div class="col">
+                        <div class="bg-main p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex align-items-center gap-3 mb-4">
+                                    <img src="assets/icons/proccess/1.svg" alt="" class="icon-size-sm">
+                                    <h5 class="fw-semibold text-dark m-0">Проблема</h5>
+                                </div>
+                                <p class=" small m-0 lh-base">
+                                    Длительные простои при смене цвета или марки материала, ведущие к потере сырья.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Результат -->
+                    <div class="col">
+                        <div class="bg-main p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex align-items-center gap-3 mb-4">
+                                    <img src="assets/icons/proccess/2.svg" alt="" class="icon-size-sm">
+                                    <h5 class="fw-semibold text-dark m-0">Результат</h5>
+                                </div>
+                                <p class=" small m-0 lh-base">
+                                    Быстрый запуск производства и сокращение объема технологических отходов.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Наше решение -->
+                    <div class="col">
+                        <div class="bg-main p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex align-items-center gap-3 mb-4">
+                                    <img src="assets/icons/proccess/3.svg" alt="" class="icon-size-sm">
+                                    <h5 class="fw-semibold text-dark m-0">Наше решение</h5>
+                                </div>
+                                <p class=" small m-0 lh-base">
+                                    Специализированные чистящие составы и технологические добавки, ускоряющие очистку шнеков и каналов.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-100 overflow-hidden bg-light">
+            <div class="container">
+                <div class="row g-0 align-items-stretch justify-content-between">
+                    <div class="col-12 col-md-5 d-flex flex-column justify-content-center">
+                        <div class=" py-lg-4 text-start">
+                            <h2 class="text-dark fw-semibold mb-3">Инженерный сервис на месте</h2>
+                            <p class="mb-5 lh-sm">
+                                Длительные простои при смене цвета или марки материала, ведущие к потере сырья.
+                            </p>
+
+                            <div class="d-flex flex-column gap-4">
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="bg-corp rounded-circle mt-2 flex-shrink-0" style="width: 8px; height: 8px;"></div>
+                                    <p class="text-dark m-0 lh-base">
+                                        Провести аудит ваших температурных режимов
+                                    </p>
+                                </div>
+
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="bg-corp rounded-circle mt-2 flex-shrink-0" style="width: 8px; height: 8px;"></div>
+                                    <p class="text-dark m-0 lh-base">
+                                        Настроить профиль шнеков под наши компаунды.
+                                    </p>
+                                </div>
+
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="bg-corp rounded-circle mt-2 flex-shrink-0" style="width: 8px; height: 8px;"></div>
+                                    <p class="text-dark m-0 lh-base">
+                                        Помочь в оптимизации циклов литья для повышения производительности
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 position-relative min-vh-50 md-min-vh-0">
+                        <img src="assets/images/process-stabilization/Services.png" alt="Инженерный сервис на месте" class="w-100 h-100 object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-white py-5 bg-corp">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-2">
+                    <img src="assets/images/logo-white.png" class="img-fluid" alt="Technoplastic">
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">О компании</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">О нас</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">История компании</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Новости</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Социальная ответственность</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Корпоративное управление</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">Производство</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Производственные технологии</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Лабораторная база</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Сертификация (ISO)</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">Продукция</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">TechnoAdd™ — добавки и мастербатчи</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Techpolen™ — PP-компаунды</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Techabryl™ — ABS-компаунды</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="mb-5">
+                        <h5 class="fw-semibold text-white mb-3">Решения</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Плёнки и упаковка</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Литьё под давлением</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Рафия и FIBC</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Трубы и профили</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Автомобильные компоненты</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Бытовая техника</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="row gy-4">
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">Инженерный подход</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Стабилизация процесса</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Повышение качества</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Оптимизация затрат</a></li>
+                            <li><a href="#" class="text-white opacity-75 text-decoration-none small">Переработка вторичного сырья</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">
+                            <a href="#" class="text-white text-decoration-none">Индивидуальные разработки</a>
+                        </h5>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">Контакты</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
+                            <li class="d-flex align-items-start gap-2 small text-white opacity-75">
+                                <span class="flex-shrink-0"><i class="bi bi-telephone-fill"></i></span>
+                                <a href="tel:+998998738000" class="text-white text-decoration-none">+998 99 873 80 00</a>
+                            </li>
+                            <li class="d-flex align-items-start gap-2 small text-white opacity-75">
+                                <span class="flex-shrink-0"><i class="bi bi-envelope-fill"></i></span>
+                                <a href="mailto:info@technoplastic.uz" class="text-white text-decoration-none">info@technoplastic.uz</a>
+                            </li>
+                            <li class="d-flex align-items-start gap-2 small text-white opacity-75">
+                                <span class="flex-shrink-0"><i class="bi bi-geo-alt-fill"></i></span>
+                                <span>г.Ташкент, Сергелийский район, ул. Новосергелийская, д. 14 А</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div>
+                        <h5 class="fw-semibold text-white mb-3">Социальные сети</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-telegram"></i> Telegram
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-facebook"></i> Facebook
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-whatsapp"></i> WhatsApp
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="text-white opacity-75 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-instagram"></i> Instagram
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/f817facf9f.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/main.js"></script>
+</body>
+
+</html>
